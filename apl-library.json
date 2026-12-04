@@ -1,0 +1,20 @@
+{
+  "name": "narwhals",
+  "package": "narwhals",
+  "version": "1.0.0",
+  "title": "مكتبة narwhals — طبقة_موحّدة_لأطر_البيانات للغة APL",
+  "description": "طبقة_موحّدة_لأطر_البيانات. كلمات عربية للغة APL تلف حزمة narwhals.",
+  "entry": "narwhals_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "narwhals"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "narwhals"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-narwhals"
+}
